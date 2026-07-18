@@ -1,0 +1,31 @@
+<svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Social-Media-Vorschaubild Platzhalter">
+  <defs>
+    <linearGradient id="ogBg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1a0f2c"/>
+      <stop offset="1" stop-color="#0b0714"/>
+    </linearGradient>
+    <linearGradient id="ogText" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF2D8A"/>
+      <stop offset="0.5" stop-color="#FF6FB0"/>
+      <stop offset="1" stop-color="#3DDCFF"/>
+    </linearGradient>
+    <radialGradient id="ogGlow" cx="80%" cy="20%" r="60%">
+      <stop offset="0" stop-color="#FF2D8A" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#FF2D8A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#ogBg)"/>
+  <circle cx="960" cy="120" r="360" fill="url(#ogGlow)"/>
+
+  <g transform="translate(90,90)">
+    <rect width="52" height="52" rx="16" fill="url(#ogText)"/>
+    <circle cx="18" cy="26" r="4.6" fill="#0B0714"/>
+    <circle cx="26" cy="26" r="4.6" fill="#0B0714"/>
+    <circle cx="34" cy="26" r="4.6" fill="#0B0714"/>
+  </g>
+
+  <text x="90" y="260" font-family="sans-serif" font-size="56" font-weight="700" fill="#F6F4FB">KI-Chat-Begleiter</text>
+  <text x="90" y="330" font-family="sans-serif" font-size="56" font-weight="700" fill="url(#ogText)">im unabhängigen Test</text>
+  <text x="90" y="400" font-family="sans-serif" font-size="26" fill="#B6AEC9">Bewertung, Erfahrungen &amp; Testbericht für den deutschen Markt</text>
+</svg>
