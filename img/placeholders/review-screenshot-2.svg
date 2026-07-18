@@ -1,0 +1,49 @@
+<svg viewBox="0 0 640 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Platzhalter: Tarifübersicht des KI-Begleiters">
+  <defs>
+    <linearGradient id="scrBg2" x1="0" y1="0" x2="640" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#160c26"/>
+      <stop offset="1" stop-color="#0b0714"/>
+    </linearGradient>
+    <linearGradient id="planGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF2D8A"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="440" rx="20" fill="url(#scrBg2)"/>
+  <rect x="0.5" y="0.5" width="639" height="439" rx="19.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+
+  <rect x="32" y="30" width="220" height="18" rx="9" fill="#ffffff" fill-opacity="0.1"/>
+  <rect x="32" y="58" width="140" height="10" rx="5" fill="#ffffff" fill-opacity="0.06"/>
+
+  <g>
+    <rect x="32" y="100" width="172" height="300" rx="18" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.1"/>
+    <rect x="52" y="126" width="80" height="14" rx="7" fill="#ffffff" fill-opacity="0.16"/>
+    <rect x="52" y="156" width="110" height="22" rx="6" fill="#ffffff" fill-opacity="0.22"/>
+    <rect x="52" y="200" width="130" height="8" rx="4" fill="#ffffff" fill-opacity="0.14"/>
+    <rect x="52" y="220" width="110" height="8" rx="4" fill="#ffffff" fill-opacity="0.14"/>
+    <rect x="52" y="240" width="120" height="8" rx="4" fill="#ffffff" fill-opacity="0.14"/>
+    <rect x="52" y="350" width="132" height="34" rx="17" fill="#ffffff" fill-opacity="0.08"/>
+  </g>
+
+  <g>
+    <rect x="234" y="86" width="172" height="328" rx="18" fill="url(#planGrad)"/>
+    <rect x="254" y="116" width="80" height="14" rx="7" fill="#ffffff" fill-opacity="0.7"/>
+    <rect x="254" y="148" width="120" height="26" rx="6" fill="#ffffff" fill-opacity="0.85"/>
+    <rect x="254" y="196" width="132" height="8" rx="4" fill="#ffffff" fill-opacity="0.55"/>
+    <rect x="254" y="216" width="112" height="8" rx="4" fill="#ffffff" fill-opacity="0.55"/>
+    <rect x="254" y="236" width="122" height="8" rx="4" fill="#ffffff" fill-opacity="0.55"/>
+    <rect x="254" y="256" width="100" height="8" rx="4" fill="#ffffff" fill-opacity="0.55"/>
+    <rect x="254" y="368" width="132" height="34" rx="17" fill="#ffffff" fill-opacity="0.9"/>
+  </g>
+
+  <g>
+    <rect x="436" y="100" width="172" height="300" rx="18" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.1"/>
+    <rect x="456" y="126" width="80" height="14" rx="7" fill="#ffffff" fill-opacity="0.16"/>
+    <rect x="456" y="156" width="110" height="22" rx="6" fill="#ffffff" fill-opacity="0.22"/>
+    <rect x="456" y="200" width="130" height="8" rx="4" fill="#ffffff" fill-opacity="0.14"/>
+    <rect x="456" y="220" width="110" height="8" rx="4" fill="#ffffff" fill-opacity="0.14"/>
+    <rect x="456" y="240" width="120" height="8" rx="4" fill="#ffffff" fill-opacity="0.14"/>
+    <rect x="456" y="350" width="132" height="34" rx="17" fill="#ffffff" fill-opacity="0.08"/>
+  </g>
+</svg>

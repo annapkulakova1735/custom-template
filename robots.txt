@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://annapkulakova1735.github.io/custom-template/sitemap.xml

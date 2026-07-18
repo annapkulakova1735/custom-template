@@ -1,0 +1,68 @@
+<svg viewBox="0 0 420 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Abstrakte, stilisierte Darstellung eines KI-Charakters">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="420" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1a0f2c"/>
+      <stop offset="1" stop-color="#0b0714"/>
+    </linearGradient>
+    <linearGradient id="faceGrad" x1="60" y1="60" x2="360" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF2D8A"/>
+      <stop offset="0.55" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#3DDCFF"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3DDCFF"/>
+      <stop offset="1" stop-color="#FF6FB0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="38%" r="60%">
+      <stop offset="0" stop-color="#FF2D8A" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#FF2D8A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="420" height="520" fill="url(#bgGrad)"/>
+  <circle cx="210" cy="190" r="200" fill="url(#glow)"/>
+
+  <g opacity="0.9">
+    <polygon points="210,60 300,120 320,230 260,340 210,380 160,340 100,230 120,120" fill="url(#faceGrad)" opacity="0.16"/>
+  </g>
+
+  <g fill="none" stroke="url(#faceGrad)" stroke-width="1.4" stroke-linejoin="round" opacity="0.9">
+    <polygon points="210,66 296,124 314,228 258,332 210,368 162,332 106,228 124,124"/>
+    <polyline points="106,228 210,190 314,228"/>
+    <polyline points="162,332 210,270 258,332"/>
+    <polyline points="210,66 210,190 210,368"/>
+    <polyline points="124,124 210,190 296,124"/>
+  </g>
+
+  <g stroke="url(#lineGrad)" stroke-width="2.2" stroke-linecap="round" opacity="0.95">
+    <line x1="150" y1="196" x2="196" y2="196"/>
+    <line x1="224" y1="196" x2="272" y2="196"/>
+    <line x1="196" y1="196" x2="210" y2="212"/>
+    <line x1="224" y1="196" x2="210" y2="212"/>
+  </g>
+
+  <g fill="#3DDCFF">
+    <circle cx="150" cy="196" r="3.4"/>
+    <circle cx="272" cy="196" r="3.4"/>
+  </g>
+  <g fill="#FF6FB0">
+    <circle cx="210" cy="212" r="3.4"/>
+  </g>
+
+  <g stroke="#ffffff" stroke-opacity="0.18" stroke-width="1">
+    <line x1="0" y1="430" x2="420" y2="430"/>
+  </g>
+
+  <g fill="none" stroke="url(#faceGrad)" stroke-width="1.2" opacity="0.7">
+    <path d="M70 430 C 70 360 140 400 210 400 C 280 400 350 360 350 430 L350 520 L70 520 Z"/>
+  </g>
+
+  <g fill="#ffffff" fill-opacity="0.06">
+    <circle cx="70" cy="80" r="2"/>
+    <circle cx="340" cy="90" r="2.4"/>
+    <circle cx="360" cy="260" r="1.6"/>
+    <circle cx="50" cy="300" r="2"/>
+    <circle cx="90" cy="440" r="1.8"/>
+    <circle cx="330" cy="420" r="2.2"/>
+  </g>
+</svg>
